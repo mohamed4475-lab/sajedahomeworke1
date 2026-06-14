@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Assignment 2</title>
+</head>
+
+<body>
+
+<h1>Main Title</h1>
+
+<h2>Sub Title</h2>
+
+<h3>Small Title</h3>
+
+<p>
+This is a paragraph.
+</p>
+
+<b>Bold Text</b>
+
+<br><br>
+
+<i>Italic Text</i>
+
+<br><br>
+
+<u>Underlined Text</u>
+
+</body>
+
+</html>
